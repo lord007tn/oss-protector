@@ -69,7 +69,7 @@ pnpm run db:migrate:local
 pnpm run db:seed
 ```
 
-> Requires Node 22.12+, [pnpm 10](https://pnpm.io/installation), and a Cloudflare account for the Worker preview.
+> Requires Node 22.12+, [pnpm 12.26.0](https://pnpm.io/installation), and a Cloudflare account for the Worker preview.
 
 ## Configuration
 

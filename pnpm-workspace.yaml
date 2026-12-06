@@ -1,7 +1,9 @@
-onlyBuiltDependencies:
-  - "@openrouter/sdk"
-  - esbuild
-  - lightningcss
-  - msw
-  - sharp
-  - workerd
+overrides:
+  nitro>h3: 2.0.2
+allowBuilds:
+  "@openrouter/sdk": true
+  esbuild: true
+  lightningcss: true
+  msw: true
+  sharp: true
+  workerd: true
