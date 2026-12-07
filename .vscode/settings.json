@@ -36,7 +36,5 @@
   "[css]": {
     "editor.defaultFormatter": "biomejs.biome"
   },
-  "emmet.showExpandedAbbreviation": "never",
-  "js/ts.tsdk.path": "node_modules/typescript/lib",
-  "js/ts.tsdk.promptToUseWorkspaceVersion": true
+  "emmet.showExpandedAbbreviation": "never"
 }
