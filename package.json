@@ -92,9 +92,9 @@
     "cloudflare-workers",
     "tanstack-start"
   ],
-  "packageManager": "pnpm@10.30.3",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=22.13.0"
   },
   "scripts": {
     "build:prepare": "tsx ./scripts/prepare-github-stars.ts",
@@ -138,19 +138,6 @@
     "commitizen": {
       "path": "node_modules/cz-git"
     }
-  },
-  "pnpm": {
-    "overrides": {
-      "nitro>h3": "2.0.2"
-    },
-    "onlyBuiltDependencies": [
-      "@openrouter/sdk",
-      "esbuild",
-      "lightningcss",
-      "msw",
-      "sharp",
-      "workerd"
-    ]
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,json,jsonc,css,scss,md,mdx}": [
